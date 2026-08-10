@@ -48,8 +48,8 @@ Aplikasi **Sistem Penerimaan Siswa Baru (SPMB)** resmi berbasis web untuk Sekola
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/username/spmb-smk.git
-cd spmb-smk
+git clone https://github.com/username/spmb.git
+cd spmb
 
 # 2. Install dependency PHP & JavaScript
 composer install
